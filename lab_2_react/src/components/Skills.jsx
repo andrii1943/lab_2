@@ -1,5 +1,5 @@
 const skills = [
-  'HTML, Git',
+  'HTML, CSS, Git',
   'React (початковий рівень)',
   'Основи інформаційної безпеки',
   'Англійська мова — рівень А1',
@@ -7,11 +7,18 @@ const skills = [
 
 function Skills() {
   return (
-    <section id="skills">
-      <h2>Навички</h2>
-      <ul>
+    <section id="skills" className="rounded-xl bg-white p-6 shadow-lg">
+      <h2 className="mb-3 border-b-2 border-brand-600 pb-1 text-2xl font-bold text-brand-700">
+        Навички
+      </h2>
+      <ul className="flex flex-wrap gap-2">
         {skills.map((skill) => (
-          <li key={skill}>{skill}</li>
+          <li
+            key={skill}
+            className="rounded-full bg-brand-100 px-3 py-1 text-sm font-medium text-brand-700 transition hover:bg-brand-600 hover:text-white"
+          >
+            {skill}
+          </li>
         ))}
       </ul>
     </section>

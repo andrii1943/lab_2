@@ -1,0 +1,239 @@
+/* =========================================================
+   styles.css — зовнішні стилі резюме
+   ========================================================= */
+
+/* ---------- 1. Змінні та скидання ---------- */
+:root {
+  --color-primary: #1d4ed8;
+  --color-dark: #0f172a;
+  --color-bg: #f1f5f9;
+  --color-card: #ffffff;
+  --radius: 12px;
+}
+
+/* Універсальний селектор + box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------- 2. Базові стилі (селектор тегу) ---------- */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--color-dark);
+  background: var(--color-bg);
+  /* Flexbox: футер притиснутий донизу */
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  margin: 0 0 12px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+h3 {
+  margin: 0 0 4px;
+}
+
+/* ---------- 3. Шапка ---------- */
+header {
+  padding: 32px 24px;
+  background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+  color: #ffffff;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 2.5rem;
+}
+
+/* Селектор класу */
+.subtitle {
+  margin: 0;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ---------- 4. Навігація (Flexbox) ---------- */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 8px 16px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Псевдокласи :hover, :focus, :active */
+nav a:hover,
+nav a:focus {
+  background: #ffffff;
+  color: var(--color-primary);
+  outline: none;
+}
+
+nav a:active {
+  transform: scale(0.96);
+}
+
+/* ---------- 5. Основний макет (CSS Grid) ---------- */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+/* Блокова модель: margin, padding, border */
+main section {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius);
+  background: var(--color-card);
+}
+
+/* Селектори ID */
+#about {
+  grid-column: 1 / -1;
+  border-left: 6px solid var(--color-primary);
+}
+
+#experience {
+  grid-column: 1;
+  grid-row: 2 / 4;
+}
+
+#education {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+#skills {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+/* ---------- 6. Статті ---------- */
+article {
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+/* Псевдокласи :last-child, :hover */
+article:last-child {
+  margin-bottom: 0;
+}
+
+article:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.2);
+}
+
+.date {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* ---------- 7. Навички ---------- */
+#skills ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#skills li {
+  margin-bottom: 6px;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Псевдоклас :nth-child */
+#skills li:nth-child(odd) {
+  background: #eff6ff;
+}
+
+/* ---------- 8. Футер ---------- */
+footer {
+  padding: 24px;
+  background: var(--color-dark);
+  color: #e2e8f0;
+  text-align: center;
+}
+
+footer h2 {
+  border-bottom-color: #e2e8f0;
+  color: #ffffff;
+}
+
+address {
+  font-style: normal;
+}
+
+footer a {
+  color: #7dd3fc;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 9. Селектори атрибутів ---------- */
+a[href^="mailto:"] {
+  font-weight: bold;
+}
+
+a[target="_blank"]::after {
+  content: " ↗";
+}
+
+/* ---------- 10. Медіазапит для вузьких екранів ---------- */
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  #experience,
+  #education,
+  #skills {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

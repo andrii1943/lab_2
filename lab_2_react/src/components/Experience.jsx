@@ -22,8 +22,13 @@ const jobs = [
 
 function Experience() {
   return (
-    <section id="experience">
-      <h2>Досвід роботи</h2>
+    <section
+      id="experience"
+      className="rounded-xl bg-white p-6 shadow-lg md:col-span-2 md:row-span-2"
+    >
+      <h2 className="mb-3 border-b-2 border-brand-600 pb-1 text-2xl font-bold text-brand-700">
+        Досвід роботи
+      </h2>
       {jobs.map((job) => (
         <ExperienceItem
           key={job.title}

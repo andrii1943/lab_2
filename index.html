@@ -5,11 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Резюме (CV) — Андрій, веброзробник">
   <title>CV — Андрій</title>
+
+  <!-- 1. Зовнішні стилі (основна частина правил) -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- 2. Внутрішні стилі (internal) -->
+  <style>
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 2px 12px;
+      border: 1px solid #166534;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.85rem;
+    }
+  </style>
 </head>
 <body>
   <header>
     <h1>Андрій</h1>
-    <p>Студент</p>
+    <!-- 3. Вбудовані стилі (inline) -->
+    <p class="subtitle" style="letter-spacing: 1px;">Junior веброзробник</p>
+    <span class="badge">Відкритий до пропозицій</span>
     <nav>
       <ul>
         <li><a href="#about">Про мене</a></li>
@@ -31,7 +50,7 @@
       <h2>Досвід роботи</h2>
       <article>
         <h3>Стажер веброзробник — Назва компанії</h3>
-        <p><em>2025 — теперішній час</em></p>
+        <p class="date"><em>2025 — теперішній час</em></p>
         <ul>
           <li>Верстка сторінок за макетами з використанням HTML.</li>
           <li>Участь у код-рев'ю та робота з Git.</li>
@@ -40,7 +59,7 @@
       </article>
       <article>
         <h3>Навчальний проєкт — Вебсайт для студентської організації</h3>
-        <p><em>2024 — 2025</em></p>
+        <p class="date"><em>2024 — 2025</em></p>
         <ul>
           <li>Розробка структури сайту та сторінок.</li>
           <li>Командна робота з використанням GitHub.</li>
@@ -51,16 +70,16 @@
     <section id="education">
       <h2>Освіта</h2>
       <article>
-        <h3>НУ'Львівська політехніка'</h3>
+        <h3>НУ'Львівська Політехніка'</h3>
         <p>Бакалавр, спеціальність «Кібербезпека»</p>
-        <p><em>2024 — теперішній час</em></p>
+        <p class="date"><em>2024 — теперішній час</em></p>
       </article>
     </section>
 
     <section id="skills">
       <h2>Навички</h2>
       <ul>
-        <li>HTML, Git</li>
+        <li>HTML, CSS, Git</li>
         <li>React (початковий рівень)</li>
         <li>Основи інформаційної безпеки</li>
         <li>Англійська мова — рівень А1</li>
