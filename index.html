@@ -35,7 +35,9 @@
         <li><a href="#experience">Досвід роботи</a></li>
         <li><a href="#education">Освіта</a></li>
         <li><a href="#skills">Навички</a></li>
+        <li><a href="#reviews">Відгуки</a></li>
         <li><a href="#contacts">Контакти</a></li>
+        <li><button id="theme-toggle" type="button">🌙 Темна тема</button></li>
       </ul>
     </nav>
   </header>
@@ -43,7 +45,7 @@
   <main>
     <section id="about">
       <h2>Про мене</h2>
-      <p>Студент технічного університету, який цікавиться веброзробкою та інформаційною безпекою. Прагну розвиватися у сфері розробки вебзастосунків і працювати в команді.</p>
+      <p>Студент(ка) технічного університету, який цікавиться веброзробкою та інформаційною безпекою. Прагну розвиватися у сфері розробки вебзастосунків і працювати в команді.</p>
     </section>
 
     <section id="experience">
@@ -70,20 +72,25 @@
     <section id="education">
       <h2>Освіта</h2>
       <article>
-        <h3>НУ'Львівська Політехніка'</h3>
+        <h3>Назва університету</h3>
         <p>Бакалавр, спеціальність «Кібербезпека»</p>
-        <p class="date"><em>2024 — теперішній час</em></p>
+        <p class="date"><em>2023 — теперішній час</em></p>
       </article>
     </section>
 
     <section id="skills">
       <h2>Навички</h2>
       <ul>
-        <li>HTML, CSS, Git</li>
+        <li>HTML, CSS, JavaScript, Git</li>
         <li>React (початковий рівень)</li>
         <li>Основи інформаційної безпеки</li>
-        <li>Англійська мова — рівень А1</li>
+        <li>Англійська мова — рівень B1</li>
       </ul>
+    </section>
+
+    <section id="reviews">
+      <h2>Відгуки попередніх роботодавців</h2>
+      <div id="reviews-list">Завантаження відгуків…</div>
     </section>
   </main>
 
@@ -93,7 +100,40 @@
       <p>Email: <a href="mailto:anndrijmatvijcuk@gmail.com">anndrijmatvijcuk@gmail.com</a></p>
       <p>GitHub: <a href="https://github.com/andrii1943" target="_blank" rel="noopener">github.com/andrii1943</a></p>
     </address>
+
+    <h3>Інформація про систему та браузер (localStorage)</h3>
+    <div id="system-info"></div>
+
     <p><small>&copy; 2026 Андрій</small></p>
   </footer>
+
+  <!-- Модальне вікно форми зворотного зв'язку -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="modal-title">Зворотний зв'язок</h2>
+      <form id="contact-form" action="https://formspree.io/f/mjyryqbq" method="POST">
+        <div class="form-field">
+          <label for="name">Ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Ім'я" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+        </div>
+        <div class="form-field">
+          <label for="phone">Номер телефону</label>
+          <input type="tel" id="phone" name="phone" placeholder="+380XXXXXXXXX" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Повідомлення</label>
+          <textarea id="message" name="message" rows="4" placeholder="Ваше повідомлення" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Надіслати</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

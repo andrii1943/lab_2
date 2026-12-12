@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Темна тема керується класом dark (на <body>), а не налаштуванням ОС */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-brand-100: #dbeafe;
   --color-brand-600: #2563eb;
