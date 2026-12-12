@@ -60,7 +60,7 @@ h3 {
 /* ---------- 3. Шапка ---------- */
 header {
   padding: 32px 24px;
-  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  background: linear-gradient(135deg, #4a2aed, #ec4899);
   color: #ffffff;
   text-align: center;
 }
@@ -106,7 +106,7 @@ nav a:focus,
 nav button:hover,
 nav button:focus {
   background: #ffffff;
-  color: #1d4ed8;
+  color: #4a2aed;
   outline: none;
 }
 
@@ -371,7 +371,7 @@ a[target="_blank"]::after {
   padding: 10px;
   border: none;
   border-radius: 8px;
-  background: #1d4ed8;
+  background: #4a2aed;
   color: #ffffff;
   font: inherit;
   font-weight: 600;
